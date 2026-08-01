@@ -1,5 +1,6 @@
 import { registerToolsCommands } from "./commands/tools.js";
-export default function register(program) {
+export function register(program) {
     registerToolsCommands(program);
 }
+export default register;
 //# sourceMappingURL=index.js.map
